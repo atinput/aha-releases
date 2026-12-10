@@ -6,8 +6,12 @@ Application development and source control are maintained separately.
 ## Downloads
 
 Use the assets on the [Releases page](https://github.com/atinput/aha-releases/releases).
-Pilot installers are available for macOS on Apple Silicon.
-Use the latest release marked **Latest**; earlier pilot releases are superseded.
+Use the latest release marked **Latest**.
+
+- **macOS on Apple Silicon.** Download `Aha_<version>_aarch64.dmg` for a manual installation or use the built-in updater.
+- **Windows 11 Home or Pro on x64 PCs.** Quit Aha and run `Aha_<version>_x64-setup.exe` for an installation or upgrade. Windows may show an unknown-publisher prompt because the installer is unsigned.
+
+### macOS updates
 
 The organization feed was introduced in `0.1.5`. Install the latest DMG manually
 once when upgrading from `0.1.4` or earlier to switch from the retired personal feed.
@@ -52,7 +56,7 @@ The updater endpoint is:
 https://github.com/atinput/aha-releases/releases/latest/download/latest.json
 ```
 
-Each release contains a versioned update archive and its signature. The app
+Each release contains a versioned macOS update archive and its signature. The app
 verifies updates with its embedded public key. Signing private keys and user
 workspace data are never published here.
 
